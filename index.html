@@ -1,0 +1,62 @@
+<html>
+    <script>
+        //setembro
+        salario = 8000
+        aluguel = 1000
+        contaDeAgua = 200
+        contaDeLuz = 100
+        internet = 100
+        transporte = 100
+        lazer = 300
+        alimentacao = 500
+        saldoSetembro = salario - aluguel - contaDeAgua - contaDeLuz - internet - transporte - lazer - alimentacao
+        console.log("Saldo de setembro: " + saldoSetembro);
+        //avaliar se tem juros ou rendimentos
+        estaNegativo = saldoSetembro < 0
+        if(estaNegativo){
+            console.log("juros setembro")
+            juros1 = saldoSetembro * 0.1
+            console.log(juros1)
+            saldoSetembro = saldoSetembro + juros1
+            console.log("Saldo de setembro com juros: " + saldoSetembro)
+
+        } else {
+            console.log("Rendimentos de setembro: ")
+            rendimentos1 = saldoSetembro * 0.005
+            console.log(rendimentos1)
+            saldoSetembro = saldoSetembro + rendimentos1
+            console.log("Saldo de setembro com rendimentos: " + saldoSetembro)
+        }
+       
+        //outubro
+        salario1 = 8000
+        aluguel1 = 4400
+        contaDeAgua1 = 900
+        contaDeLuz1 = 600
+        internet1 = 300
+        transporte1 = 900
+        lazer1 = 2000
+        alimentacao1 = 2600
+
+        saldoOutubro = salario1 - aluguel1 - contaDeAgua1 - contaDeLuz1 - internet1 - transporte1 - lazer1 - alimentacao1
+        novoSaldoOuturo = 0
+        console.log("Saldo de outubro: " + saldoOutubro);
+        estaNegativo2 = saldoOutubro < 0
+        if(estaNegativo2){
+            console.log("Juros de outubro: ")
+            juros2 = saldoOutubro * 0.1
+            console.log(juros2)
+            saldoOutubro = saldoOutubro + juros2
+            console.log("Saldo de outubro com juros: " + saldoOutubro)
+        } else {
+            console.log("Rendimentos de outubro: ")
+            rendimentos2 = saldoOutubro * 0.005
+            console.log(rendimentos2)
+            saldoOutubro = saldoOutubro + rendimentos2
+            console.log("Saldo de outubro com rendimentos: " + saldoOutubro)
+        }
+
+        acomuladoAno = saldoSetembro + saldoOutubro
+        console.log("Acomulado do ano: " + acomuladoAno)
+</script>
+</html>
